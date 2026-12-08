@@ -1,35 +1,55 @@
-# Olá, eu sou o Weverton 👋
+<h1 align="center">Weverton Arthur</h1>
+<p align="center"><strong>Desenvolvedor Back-end Python</strong> · Automação · Testes · Open Source</p>
 
-Desenvolvedor em formação com foco em **back-end Python**. Venho do suporte técnico, onde aprendi a automatizar o trabalho repetitivo, e hoje construo ferramentas e APIs em Python e contribuo com projetos open source.
+<p align="center">
+  <a href="https://www.linkedin.com/in/Weverton-Arthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-- 🔭 Contribuindo com o [netbox-zabbix-sync-plugin](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin), um plugin Django para NetBox
-- 🌱 Estudando agora: Django, FastAPI, testes automatizados (pytest) e CI com GitHub Actions
-- 💬 Pode me chamar para falar de Python, automação e back-end
+---
 
-### 🛠️ Tecnologias
+## Sobre mim
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+Venho do suporte técnico, onde comecei a programar para automatizar tarefas repetitivas de diagnóstico e manutenção. Hoje meu foco é **back-end com Python**: APIs, testes automatizados e integração contínua.
 
-### 🤝 Contribuições open source
+Contribuo com projetos open source, o que me dá prática com código de produção, revisão de código e fluxo de trabalho com Git.
+
+## Stack
+
+**Linguagens e frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+
+**Testes e qualidade**
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Estudando agora:** FastAPI · SQLAlchemy · Docker
+
+## Contribuições open source
 
 | Projeto | Contribuição | Status |
 |---|---|---|
-| [netbox-zabbix-sync-plugin](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin) | [#51](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin/pull/51): correção de bug com Django signals, data migration e testes automatizados | 🟡 Em revisão |
+| [dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#68](https://github.com/Dash10107/dsa-cheatsheet/pull/68): implementação de 4 funções que estavam vazias no template de heap e 21 testes com pytest, incluindo testes aleatórios contra implementações de referência | ✅ Merged |
+| [netbox-zabbix-sync-plugin](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin) | [#51](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin/pull/51): correção de bug em plugin Django para NetBox, com signal `post_save`, data migration e testes automatizados | 🔍 Em revisão |
 
-### 📂 Projetos
+## Projetos
 
-| Projeto | Descrição |
-|---|---|
-| [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Automação em PowerShell para diagnóstico e manutenção de Windows, com menu interativo e logs |
-| [Analise_de_Dados](https://github.com/Weverton-Correia/Analise_de_Dados) | Análise exploratória de vendas com Python e Pandas |
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Automação de diagnóstico e manutenção de Windows, com menu interativo e logs por sessão | PowerShell |
+| [Analise_de_Dados](https://github.com/Weverton-Correia/Analise_de_Dados) | Análise exploratória de dados de vendas | Python · Pandas · Jupyter |
 
-### 📫 Contato
+## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Weverton-Arthur/)
+Aberto a oportunidades como **Desenvolvedor Back-end Python (júnior)**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
