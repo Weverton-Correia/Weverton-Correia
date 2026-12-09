@@ -41,6 +41,7 @@ Contribuo com projetos open source, o que me dá prática com código de produç
 | Projeto | Contribuição | Status |
 |---|---|---|
 | [dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#68](https://github.com/Dash10107/dsa-cheatsheet/pull/68): implementação de 4 funções que estavam vazias no template de heap e 21 testes com pytest, incluindo testes aleatórios contra implementações de referência | ✅ Merged |
+| [dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) | [#102](https://github.com/Dash10107/dsa-cheatsheet/pull/102): testes do template de pilha (divisão com truncamento em direção ao zero na notação polonesa reversa e teste aleatório contra força bruta) | ✅ Merged |
 | [netbox-zabbix-sync-plugin](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin) | [#51](https://github.com/TheNetworkGuy/netbox-zabbix-sync-plugin/pull/51): correção de bug em plugin Django para NetBox, com signal `post_save`, data migration e testes automatizados | 🔍 Em revisão |
 
 ## Projetos
