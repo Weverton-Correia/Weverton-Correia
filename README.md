@@ -1,4 +1,4 @@
-<h1 align="center">Weverton Arthur</h1>
+<h1 align="center">Weverton Correia</h1>
 <p align="center"><strong>Desenvolvedor Back-end Python</strong> · Automação · Testes · Open Source</p>
 
 <p align="center">
