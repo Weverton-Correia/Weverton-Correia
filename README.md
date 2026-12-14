@@ -11,7 +11,13 @@
 
 Trabalho com infraestrutura e segurança em ambientes corporativos Windows e Linux há mais de 4 anos. Uso Python para automatizar o que faço no dia a dia: analisar logs, verificar máquinas e tirar trabalho repetitivo da equipe.
 
-Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conclusão em 2027).
+Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conclusão prevista em 2026).
+
+## Experiência
+
+- **Analista de Infraestrutura** — Omega Light (atual)
+- **Analista de TI** — Netter Industrial (2025)
+- **Analista de Suporte** — Tecnocomp (2021–2025) e Foundever (2021)
 
 ## Segurança e infraestrutura
 
@@ -27,7 +33,7 @@ Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conc
 - **Testes** com pytest e **Git/GitHub** no fluxo de pull requests
 - **5 pull requests aceitos** em projetos open source de terceiros, entre eles a [validação de porta TCP](https://github.com/hermes-labs-ai/zer0dex/pull/82) num CLI e a [correção de um bug de encoding no Windows](https://github.com/hermes-labs-ai/zer0dex/pull/84) que eu mesmo encontrei
 
-**Ferramentas:** Active Directory · Windows Server · Linux · VMware · Grafana · Python · PowerShell · Git · pytest
+**Ferramentas:** Active Directory · Windows Server · Linux · VMware · Grafana · Python · Git · pytest
 
 **Estudando agora:** KQL
 
