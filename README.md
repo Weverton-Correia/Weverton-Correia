@@ -1,5 +1,5 @@
 <h1 align="center">Weverton Correia</h1>
-<p align="center"><strong>Desenvolvedor Back-end Python</strong> · Automação · Testes · Open Source</p>
+<p align="center"><strong>Desenvolvedor Python</strong> · Back-end · IA · Segurança · Open Source</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Weverton-Arthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -9,7 +9,9 @@
 
 ## Sobre mim
 
-Venho do suporte técnico, onde comecei a programar para automatizar tarefas repetitivas de diagnóstico e manutenção. Hoje meu foco é **back-end com Python**: APIs, testes automatizados e integração contínua.
+Trabalho com infraestrutura e segurança de TI: Active Directory, antivírus corporativo (EDR), VPN e tratamento de incidentes. Comecei a programar para automatizar tarefas repetitivas do suporte, e hoje uso **Python** em dois caminhos: **back-end** (APIs, testes automatizados, integração contínua) e **segurança** (análise de logs e triagem de incidentes).
+
+Curso o CST em Segurança da Informação na Universidade São Judas Tadeu.
 
 Contribuo com projetos open source, o que me dá prática com código de produção, revisão de código e fluxo de trabalho com Git.
 
@@ -50,9 +52,10 @@ Contribuo com projetos open source, o que me dá prática com código de produç
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [detector-forca-bruta](https://github.com/Weverton-Correia/detector-forca-bruta) | Triagem de ataques de força bruta em logs SSH: falhas por IP, usuários tentados, janela de horário e separação entre IPs externos e da rede interna | Python |
 | [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Automação de diagnóstico e manutenção de Windows, com menu interativo e logs por sessão | PowerShell |
 | [Analise_de_Dados](https://github.com/Weverton-Correia/Analise_de_Dados) | Análise exploratória de dados de vendas | Python · Pandas · Jupyter |
 
 ## Contato
 
-Aberto a oportunidades como **Desenvolvedor Back-end Python (júnior)**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
+Aberto a oportunidades como **Desenvolvedor Python (júnior)** e **Analista de Segurança / Resposta a Incidentes**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
