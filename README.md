@@ -1,5 +1,5 @@
 <h1 align="center">Weverton Correia</h1>
-<p align="center">Segurança da Informação · Infraestrutura · Resposta a incidentes</p>
+<p align="center">Segurança da Informação · Infraestrutura · Python</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Weverton-Arthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -9,27 +9,25 @@
 
 ## Sobre mim
 
-Trabalho com infraestrutura e segurança em ambientes corporativos Windows e Linux há mais de 4 anos. Cuido de identidades e acessos, proteção das estações, VPN e do atendimento a incidentes. Uso Python e PowerShell para automatizar tarefas e analisar logs.
+Trabalho com infraestrutura e segurança em ambientes corporativos Windows e Linux há mais de 4 anos. Uso Python para automatizar o que faço no dia a dia: analisar logs, verificar máquinas e tirar trabalho repetitivo da equipe.
 
 Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conclusão em 2027).
 
-## No dia a dia
+## Segurança e infraestrutura
 
-**Active Directory e acessos**
-- Usuários, grupos e permissões com o princípio do menor privilégio
-- Acesso a pastas compartilhadas e caixas de e-mail só para quem precisa
-- Contas e permissões no ERP da empresa
+- **Active Directory:** usuários, grupos e permissões com o princípio do menor privilégio
+- **Proteção:** antivírus corporativo (EDR), com políticas, alertas e tratamento de ameaças
+- **Acesso remoto e rede:** VPN e incidentes de conectividade
+- **Servidores:** Windows e Linux, com políticas de segurança nas estações
+- **Incidentes:** atendimento, registro e documentação
 
-**Estações e servidores**
-- Antivírus corporativo (EDR): políticas, alertas e tratamento de ameaças
-- Políticas de segurança nas estações de trabalho
-- Servidores Windows e Linux
+## Desenvolvimento
 
-**Rede e incidentes**
-- VPN para acesso remoto
-- Incidentes de hardware, software e conectividade, com registro e documentação
+- **Python** para automação, análise de logs e ferramentas de linha de comando
+- **Testes** com pytest e **Git/GitHub** no fluxo de pull requests
+- **5 pull requests aceitos** em projetos open source de terceiros, entre eles a [validação de porta TCP](https://github.com/hermes-labs-ai/zer0dex/pull/82) num CLI e a [correção de um bug de encoding no Windows](https://github.com/hermes-labs-ai/zer0dex/pull/84) que eu mesmo encontrei
 
-**Ferramentas:** Active Directory · Windows Server · Linux · VMware · Grafana · Python · PowerShell · Git
+**Ferramentas:** Active Directory · Windows Server · Linux · VMware · Grafana · Python · PowerShell · Git · pytest
 
 **Estudando agora:** KQL
 
@@ -41,8 +39,6 @@ Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conc
 | [verificador-portas](https://github.com/Weverton-Correia/verificador-portas) | Verifica portas TCP abertas e compara com as que deveriam estar abertas, alertando para portas inesperadas ou de risco (RDP, SMB, bancos de dados) | Python |
 | [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Diagnóstico e manutenção de Windows com menu interativo e log de cada sessão | PowerShell |
 
-Também contribuo com projetos open source em Python: 5 pull requests aceitos, entre eles a [validação de porta TCP](https://github.com/hermes-labs-ai/zer0dex/pull/82) e a [correção de um bug de encoding no Windows](https://github.com/hermes-labs-ai/zer0dex/pull/84) que eu mesmo encontrei.
-
 ## Contato
 
-Aberto a vagas de **Analista de Segurança**, **SOC** e **Resposta a Incidentes**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
+Aberto a vagas de **Segurança da Informação** (SOC, resposta a incidentes) e **Desenvolvimento Python**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
