@@ -37,6 +37,7 @@ Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conc
 |---|---|---|
 | [detector-forca-bruta](https://github.com/Weverton-Correia/detector-forca-bruta) | Lê logs de autenticação do Linux (SSH) e do Windows (evento 4625) e aponta tentativas de força bruta: falhas por IP, usuários tentados, horário do ataque e separação entre IPs externos e da rede interna | Python |
 | [verificador-portas](https://github.com/Weverton-Correia/verificador-portas) | Verifica portas TCP abertas e compara com as que deveriam estar abertas, alertando para portas inesperadas ou de risco (RDP, SMB, bancos de dados) | Python |
+| [monitor-conexoes](https://github.com/Weverton-Correia/monitor-conexoes) | Mostra, de dentro da máquina, quais programas escutam portas e com quem conversam, e alerta para o que é suspeito: programa rodando de pasta temporária, porta de ataque conhecida ou PowerShell conversando com a internet | Python |
 | [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Diagnóstico e manutenção de Windows com menu interativo e log de cada sessão | PowerShell |
 
 ## Contato
