@@ -13,12 +13,6 @@ Trabalho com infraestrutura e segurança em ambientes corporativos Windows e Lin
 
 Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conclusão prevista em 2026).
 
-## Experiência
-
-- **Analista de Infraestrutura** — Omega Light (atual)
-- **Analista de TI** — Netter Industrial (2025)
-- **Analista de Suporte** — Tecnocomp (2021–2025) e Foundever (2021)
-
 ## Segurança e infraestrutura
 
 - **Active Directory:** usuários, grupos e permissões com o princípio do menor privilégio
