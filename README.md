@@ -52,7 +52,8 @@ Contribuo com projetos open source, o que me dá prática com código de produç
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [detector-forca-bruta](https://github.com/Weverton-Correia/detector-forca-bruta) | Triagem de ataques de força bruta em logs SSH: falhas por IP, usuários tentados, janela de horário e separação entre IPs externos e da rede interna | Python |
+| [detector-forca-bruta](https://github.com/Weverton-Correia/detector-forca-bruta) | Triagem de ataques de força bruta em logs de autenticação do Linux (SSH) e do Windows (evento 4625, em XML, CSV ou Excel): falhas por IP, usuários tentados, janela de horário e separação entre IPs externos e da rede interna | Python |
+| [verificador-portas](https://github.com/Weverton-Correia/verificador-portas) | Verificação de portas TCP abertas comparada a uma linha de base, com alerta para portas inesperadas ou de risco (RDP, SMB, bancos de dados) | Python |
 | [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Automação de diagnóstico e manutenção de Windows, com menu interativo e logs por sessão | PowerShell |
 | [Analise_de_Dados](https://github.com/Weverton-Correia/Analise_de_Dados) | Análise exploratória de dados de vendas | Python · Pandas · Jupyter |
 
