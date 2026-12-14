@@ -1,5 +1,5 @@
 <h1 align="center">Weverton Correia</h1>
-<p align="center">Segurança da Informação · Infraestrutura · Python</p>
+<p align="center">Segurança da Informação · Desenvolvimento Python · Infraestrutura</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Weverton-Arthur/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -23,13 +23,11 @@ Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conc
 
 ## Desenvolvimento
 
-- **Python** para automação, análise de logs e ferramentas de linha de comando
-- **Testes** com pytest e **Git/GitHub** no fluxo de pull requests
-- **5 pull requests aceitos** em projetos open source de terceiros, entre eles a [validação de porta TCP](https://github.com/hermes-labs-ai/zer0dex/pull/82) num CLI e a [correção de um bug de encoding no Windows](https://github.com/hermes-labs-ai/zer0dex/pull/84) que eu mesmo encontrei
+- **Python** para automação e ferramentas de segurança de linha de comando (os projetos abaixo)
+- **5 pull requests aceitos** em projetos open source Python, entre eles uma [validação em API FastAPI/Pydantic](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1683) e a [correção de um bug de encoding no Windows](https://github.com/hermes-labs-ai/zer0dex/pull/84) que eu mesmo encontrei. Parte dos PRs adicionou testes com **pytest**
+- Direção de estudo: **backend com Python** (FastAPI) e **KQL** para análise de logs
 
-**Ferramentas:** Active Directory · Windows Server · Linux · VMware · Grafana · Python · Git · pytest
-
-**Estudando agora:** KQL
+**Ferramentas:** Python · Git/GitHub · Ruff · Bandit · Active Directory · Windows Server · Linux · VPN
 
 ## Projetos
 
@@ -42,4 +40,4 @@ Curso o CST em Segurança da Informação na Universidade São Judas Tadeu (conc
 
 ## Contato
 
-Aberto a vagas de **Segurança da Informação** (SOC, resposta a incidentes) e **Desenvolvimento Python**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
+Aberto a vagas de **Segurança da Informação** (SOC, resposta a incidentes) e de **Desenvolvimento Python** (backend). Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
