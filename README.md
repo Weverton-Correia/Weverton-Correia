@@ -1,9 +1,9 @@
 <h1 align="center">Weverton Correia</h1>
-<p align="center">Desenvolvimento Python · Segurança da Informação · Infraestrutura</p>
+<p align="center">Infraestrutura · DevOps · Cloud · Python</p>
 
 <p align="center">
   <a href="https://github.com/Weverton-Correia">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Automatizo+infraestrutura+com+Python+%F0%9F%90%8D;Ferramentas+de+seguran%C3%A7a+blue+team+%F0%9F%9B%A1%EF%B8%8F;7+PRs+aceitos+em+projetos+open+source+%F0%9F%9A%80;Colaborador+da+Hermes+Labs+%F0%9F%A4%9D" alt="Digitando...">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Infraestrutura+virando+c%C3%B3digo+%E2%9A%99%EF%B8%8F;Automatizo+infra+com+Python+e+GitHub+Actions+%F0%9F%90%8D;Rumo+a+DevOps+e+Cloud+%E2%98%81%EF%B8%8F;7+PRs+aceitos+em+projetos+open+source+%F0%9F%9A%80" alt="Digitando...">
   </a>
 </p>
 
@@ -18,7 +18,8 @@
 Trabalho com **infraestrutura e segurança** em ambientes corporativos Windows e Linux há mais de 4 anos. Uso **Python** para automatizar o dia a dia: analisar logs, verificar máquinas e tirar trabalho repetitivo da equipe.
 
 - 🎓 CST em **Segurança da Informação** na Universidade São Judas Tadeu
-- 🎯 Rumo a **dev Python com foco em segurança** (backend, AppSec, DevSecOps)
+- 🎯 Rumo a **DevOps / Cloud**, com tempero de segurança (DevSecOps)
+- 📚 Estudando: Linux a fundo, Docker, AWS e Terraform
 - 🤝 Colaborador (*triage*) da **[Hermes Labs](https://github.com/hermes-labs-ai)**: lintlang, zer0dex e little-canary
 - 🌱 Treinando lógica com um circuito de 50 desafios de Python, corrigidos automaticamente pelo GitHub Actions
 - 💬 Pode falar comigo sobre: Active Directory, EDR, VPN, logs de autenticação e automação
@@ -59,5 +60,5 @@ Trabalho com **infraestrutura e segurança** em ambientes corporativos Windows e
 
 ### 📫 Contato
 
-Aberto a vagas de **Desenvolvimento Python** e **Segurança da Informação** (AppSec, SOC, resposta a incidentes), de preferência remotas. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
+Aberto a vagas de **DevOps**, **Cloud**, **SRE** e **Infraestrutura com cloud**, de preferência remotas. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
 
