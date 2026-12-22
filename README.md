@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/Weverton-Correia">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Infraestrutura+virando+c%C3%B3digo+%E2%9A%99%EF%B8%8F;Automatizo+infra+com+Python+e+GitHub+Actions+%F0%9F%90%8D;Rumo+a+DevOps+e+Cloud+%E2%98%81%EF%B8%8F;7+PRs+aceitos+em+projetos+open+source+%F0%9F%9A%80" alt="Digitando...">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Desenvolvimento+Python;DevOps" alt="Digitando...">
   </a>
 </p>
 
@@ -46,7 +46,7 @@ Trabalho com **infraestrutura e segurança** em ambientes corporativos Windows e
 | 🌍 | [verificador-geoip](https://github.com/Weverton-Correia/verificador-geoip) | Geolocaliza IPs suspeitos, mostra a bandeira do país e exporta para CSV |
 | 📡 | [monitor-conexoes](https://github.com/Weverton-Correia/monitor-conexoes) | Mostra quais programas escutam portas e com quem conversam, e alerta para o suspeito (pasta temporária, porta de ataque, PowerShell falando com a internet) |
 | 🚪 | [verificador-portas](https://github.com/Weverton-Correia/verificador-portas) | Verifica portas TCP abertas e alerta para as inesperadas ou de risco (RDP, SMB, bancos de dados) |
-| ☕ | [cafe-do-dev](https://github.com/Weverton-Correia/cafe-do-dev) | Assistente no Telegram que roda no GitHub Actions: resumo diário de vagas, estudos e PRs, com comandos por mensagem |
+| ☕ | [cafe-do-dev](https://github.com/Weverton-Correia/cafe-do-dev) | Assistente no Telegram que roda no GitHub Actions: resumo diário de estudos, tarefas e PRs, com comandos por mensagem |
 | 🧰 | [Suporte-N1](https://github.com/Weverton-Correia/Suporte-N1) | Diagnóstico e manutenção de Windows em PowerShell, com menu interativo e log de cada sessão |
 
 ### 🌐 Open source
@@ -60,5 +60,5 @@ Trabalho com **infraestrutura e segurança** em ambientes corporativos Windows e
 
 ### 📫 Contato
 
-Aberto a vagas de **DevOps**, **Cloud**, **SRE** e **Infraestrutura com cloud**, de preferência remotas. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/Weverton-Arthur/).
 
