@@ -15,7 +15,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Trabalho com **infraestrutura e segurança** em ambientes corporativos Windows e Linux há mais de 4 anos. Uso **Python** para automatizar o dia a dia: analisar logs, verificar máquinas e tirar trabalho repetitivo da equipe.
+Trabalho com **infraestrutura** em ambientes corporativos Windows e Linux há mais de 4 anos. Uso **Python** para automatizar o dia a dia: analisar logs, verificar máquinas e tirar trabalho repetitivo da equipe.
 
 - 🎓 CST em **Segurança da Informação** na Universidade São Judas Tadeu
 - 🎯 Rumo a **DevOps / Cloud**, com tempero de segurança (DevSecOps)
